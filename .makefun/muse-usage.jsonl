@@ -1,0 +1,4 @@
+{"agent_id": "f801fd5d-e045-42f9-b3d0-3ff01d2fa505", "created_at": 1797610264, "input_tokens": 239863, "message_id": "01a289eb-9d34-78e1-8116-ee9bcecbfbaa", "model": "ipnext/p5.1-v5", "output_tokens": 1934}
+{"agent_id": "f801fd5d-e045-42f9-b3d0-3ff01d2fa505", "created_at": 1797610284, "input_tokens": 84650, "message_id": "c106f3c8-3a7d-00ab-bf3f-b116a678346f", "model": "ipnext/p5.1-v5", "output_tokens": 127}
+{"agent_id": "3927694a-2b3c-46ed-af8b-c5a1e2fea711", "created_at": 1797610460, "input_tokens": 4921633, "message_id": "01a289eb-d0b8-792b-ae0d-fa168acfda89", "model": "ipnext/p5.1-v5", "output_tokens": 14433}
+{"agent_id": "f801fd5d-e045-42f9-b3d0-3ff01d2fa505", "created_at": 1797610480, "input_tokens": 724892, "message_id": "7d174a03-e1cb-a5da-c3f8-64e86956b83a", "model": "ipnext/p5.1-v5", "output_tokens": 2225}
